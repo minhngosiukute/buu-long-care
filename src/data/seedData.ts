@@ -17,8 +17,8 @@ export const DEFAULT_SETTINGS: AppSettings = {
   orgLine1: 'CHI HỘI NAM Y TRÚC LÂM',
   orgLine2: 'PHÒNG CHĂM SÓC SỨC KHỎE - CHÙA BỬU LONG',
   orgAddress: '81 Nguyễn Xiển, Phường Long Bình, TP. HCM',
-  leftLogoUrl: '',
-  rightLogoUrl: '',
+  leftLogoUrl: 'https://lh3.googleusercontent.com/d/1oqgIJq6bi-2wcL69Sm2DqYp15i843Vwx',
+  rightLogoUrl: 'https://lh3.googleusercontent.com/d/18mK6yeggR01r6rbGKOO9J9u3P6yJc7sW',
   appsScriptUrl:
     'https://script.google.com/macros/s/AKfycbzlFq84V08SgZEWHzT7Uunki7shamx2dlKokPNdL5nqE1DjD34IdYi6XECCxHwe_fzt/exec',
   autoSync: true,
