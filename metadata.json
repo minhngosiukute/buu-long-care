@@ -1,0 +1,6 @@
+{
+  "name": "Bửu Long Care",
+  "description": "Hệ thống quản lý và theo dõi chăm sóc sức khỏe - Chi hội Nam Y Trúc Lâm, Phòng Chăm sóc Sức khỏe Chùa Bửu Long. Hỗ trợ đồng bộ Google Sheets 2 chiều.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
