@@ -75,7 +75,7 @@ const NAV_ITEMS: { id: AppView; label: string; shortLabel: string; icon: typeof 
   { id: 'patients', label: 'Người được chăm sóc', shortLabel: 'Người bệnh', icon: Users },
   { id: 'records', label: 'Phiếu chăm sóc', shortLabel: 'Phiếu', icon: ClipboardList },
   { id: 'staff', label: 'Nhân viên', shortLabel: 'Nhân viên', icon: UserCheck },
-   { id: 'settings', label: 'Google Sheets & Cài đặt', shortLabel: 'Cài đặt', icon: Settings },
+  //  { id: 'settings', label: 'Google Sheets & Cài đặt', shortLabel: 'Cài đặt', icon: Settings },
 ];
 
 export default function App() {
